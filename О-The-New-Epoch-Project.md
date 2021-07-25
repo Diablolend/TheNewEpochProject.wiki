@@ -1,1 +1,3 @@
-Welcome to the TheNewEpochProject wiki!
+Добро пожаловать в наш глоссарий, странник!
+
+*в разработке*
