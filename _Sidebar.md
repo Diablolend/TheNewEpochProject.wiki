@@ -9,6 +9,10 @@
 * Гайды
 * Плагины
 
+#### The New Epoch Server - Red
+
+#### The New Epoch Server - Green
+
 #### The New Epoch Server - Blue
 * О сервере
 * Правила
