@@ -1,6 +1,6 @@
 ## Основная информация
 - О The New Epoch Project
-- 
+- Контакты
 ## Игровые сервера
 ### Сервера Minecraft
 #### The New Epoch Server - General
