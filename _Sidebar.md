@@ -3,17 +3,17 @@
 - 
 ## Игровые сервера
 ### Сервера Minecraft
-* The New Epoch Server - General
-  * О сервере
-  * Правила
-  * Гайды
-  * Плагины
+####The New Epoch Server - General
+* О сервере
+* Правила
+* Гайды
+* Плагины
 
-* The New Epoch Server - Blue
-  * О сервере
-  * Правила
-  * Гайды
-  * Плагины
+####The New Epoch Server - Blue
+* О сервере
+* Правила
+* Гайды
+* Плагины
 
 ### Сервер TES3MP
 * Nerevars Reborn
