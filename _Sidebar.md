@@ -4,11 +4,7 @@
 ## Игровые сервера
 ### Сервера Minecraft
 #### The New Epoch Server - General
-* О сервере
-* Правила
-* Гайды
-* Плагины
-
+123
 #### The New Epoch Server - Red
 
 #### The New Epoch Server - Green
