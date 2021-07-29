@@ -4,11 +4,11 @@
 ## Игровые сервера
 ### Сервера Minecraft
 #### The New Epoch Server - General
-123
+[В данный заморожен]
 #### The New Epoch Server - Red
-
+[В данный момент не разрабатывается]
 #### The New Epoch Server - Green
-
+[В данный момент не разрабатывается]
 #### The New Epoch Server - Blue
 * О сервере
 * Правила
