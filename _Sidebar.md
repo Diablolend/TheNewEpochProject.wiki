@@ -5,11 +5,11 @@
 ## Игровые сервера
 ### Сервера Minecraft
 #### The New Epoch Server - General
-[В данный заморожен]
+[На данный момент заморожен]
 #### The New Epoch Server - Red
-[В данный момент не разрабатывается]
+[На данный момент не разрабатывается]
 #### The New Epoch Server - Green
-[В данный момент не разрабатывается]
+[На данный момент не разрабатывается]
 #### The New Epoch Server - Blue
 * [О Сервере](https://github.com/Diablolend/TheNewEpochProject/wiki/О-The-New-Epoch-Server----Blue)
 * Правила
