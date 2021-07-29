@@ -10,7 +10,7 @@
 #### The New Epoch Server - Green
 [В данный момент не разрабатывается]
 #### The New Epoch Server - Blue
-* О сервере
+* [О Сервере](https://github.com/Diablolend/TheNewEpochProject/wiki/О-The-New-Epoch-Server----Blue)
 * Правила
 * Гайды
 * Плагины
