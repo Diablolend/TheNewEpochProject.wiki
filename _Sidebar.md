@@ -1,5 +1,5 @@
 ## Основная информация
-- О The New Epoch Project
+- [О The New Epoch Project](https://github.com/Diablolend/TheNewEpochProject/wiki/О-The-New-Epoch-Project)
 - Контакты
 ## Игровые сервера
 ### Сервера Minecraft
