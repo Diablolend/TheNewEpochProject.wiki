@@ -1,4 +1,4 @@
-<p style="text-align: center;">НАВИГАЦИЯ</p>
+<h1 align="center"> НАВИГАЦИЯ </h1>
 
 ## Основная информация
 - [О The New Epoch Project](https://github.com/Diablolend/TheNewEpochProject/wiki/О-The-New-Epoch-Project)
