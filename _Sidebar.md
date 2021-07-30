@@ -8,7 +8,8 @@
 
 <h2 align="center"> Игровые сервера </h2>
 
-### Сервера Minecraft
+<h3 align="center"> Сервера Minecraft </h3>
+
 #### 🟡 [The New Epoch Server - General](https://github.com/Diablolend/TheNewEpochProject/wiki/The-New-Epoch-Server-General) 🟡
 [На данный момент заморожен]
 #### 🔴 [The New Epoch Server - Red](https://github.com/Diablolend/TheNewEpochProject/wiki/The-New-Epoch-Server-Red) 🔴
@@ -20,7 +21,8 @@
 * Гайды
 * Плагины
 
-### Сервер TES3MP
+<h3 align="center"> Сервер TES3MP </h3>
+
 * Nerevars Reborn
 
 <h2 align="center"> Подвал </h2>
