@@ -35,3 +35,5 @@ The New Epoch General (или TNESGen, TNESGold, TNESOriginal, Diablolend server
   
 
 </details>
+
+<span style="color:blue">some *blue* text</span>.
