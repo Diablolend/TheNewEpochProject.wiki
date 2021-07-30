@@ -11,9 +11,27 @@ The New Epoch General (или TNESGen, TNESGold, TNESOriginal, Diablolend server
 Год шёл, всё было довольно неплохо. Онлайн составлял 3-6 человека в день. Но однажды случилось то, чего ожидать никак не могли. Система, на которой стоял сервер, внезапно отдал концы. В итоге тогда ещё не очень прямых рук, администратор случайно форматнул диск в ноль. Но всё удалось вернуть, ведь по счастливой случайности была резервная копия и не пришлось всё восстанавливать с нуля. Но след был оставлен. Поэтому, под почти самый конец 2012 года, проект был отправлен в пониженный приоритет, а администрация стала покорять другие сервера, включая и руководителя.
 </details>
 
-Основной текст
->>>
-Скрытый текст
-<<<
-Продолжение основного текста
+|    Heading Centered    | Heading Left Aligned   |  Heading Centered  |   Heading Right Aligned |
+|------------------------|:-----------------------|:------------------:|------------------------:|
+| Cell text left aligned | Cell text left aligned | Cell text centered | Cell text right aligned |
+| cell 21                | cell 22                |      cell 22       |                 cell 22 |
 
+<details>
+
+  <summary>Spoiler warning</summary>
+
+  
+
+  Spoiler text. Note that it's important to have a space after the summary tag. You should be able to write any markdown you want inside the `<details>` tag... just make sure you close `<details>` afterward.
+
+  
+
+  ```javascript
+
+  console.log("I'm a code block!");
+
+  ```
+
+  
+
+</details>
