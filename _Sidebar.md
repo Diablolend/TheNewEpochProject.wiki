@@ -23,6 +23,6 @@
 
 <h3 align="center"> Сервер TES3MP </h3>
 
-#### Nerevars Reborn
+#### ⚔️ The New Epoch Server - Rising ⚔️
 
 <h2 align="center"> Подвал </h2>
