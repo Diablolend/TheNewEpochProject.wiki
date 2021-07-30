@@ -12,12 +12,8 @@ The New Epoch General (или TNESGen, TNESGold, TNESOriginal, Diablolend server
 </details>
 
 Основной текст
-
 >>>
-
 Скрытый текст
-
 <<<
-
 Продолжение основного текста
 
