@@ -2,7 +2,7 @@
 
 <h2 align="center"> Основная информация </h2>
 
-- [О The New Epoch Project](https://github.com/Diablolend/TheNewEpochProject/wiki/О-The-New-Epoch-Project)
+- [О The New Epoch Project](https://github.com/Diablolend/TheNewEpochProject/wiki)
 - [FAQ](https://github.com/Diablolend/TheNewEpochProject/wiki/FAQ)
 - [Контакты](https://github.com/Diablolend/TheNewEpochProject/wiki/Контакты)
 
