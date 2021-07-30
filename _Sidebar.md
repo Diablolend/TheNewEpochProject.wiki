@@ -5,7 +5,9 @@
 - [О The New Epoch Project](https://github.com/Diablolend/TheNewEpochProject/wiki/О-The-New-Epoch-Project)
 - [FAQ](https://github.com/Diablolend/TheNewEpochProject/wiki/FAQ)
 - [Контакты](https://github.com/Diablolend/TheNewEpochProject/wiki/Контакты)
-## Игровые сервера
+
+<h2 align="center"> Игровые сервера </h2>
+
 ### Сервера Minecraft
 #### 🟡 [The New Epoch Server - General](https://github.com/Diablolend/TheNewEpochProject/wiki/The-New-Epoch-Server-General) 🟡
 [На данный момент заморожен]
@@ -21,4 +23,4 @@
 ### Сервер TES3MP
 * Nerevars Reborn
 
-## Игровые сервера
+<h2 align="center"> Подвал </h2>
