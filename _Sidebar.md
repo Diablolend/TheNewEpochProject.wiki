@@ -1,4 +1,4 @@
-<h1 align="center"> НАВИГАЦИЯ </h1>
+<h1 align="center"> Содержание </h1>
 
 <h2 align="center"> Основная информация </h2>
 
