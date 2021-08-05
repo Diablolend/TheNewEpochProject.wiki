@@ -17,7 +17,7 @@
 #### 🟢 [The New Epoch Server - Green](https://github.com/Diablolend/TheNewEpochProject/wiki/The-New-Epoch-Server-Green) 🟢
 [На данный момент не разрабатывается]
 #### 🔵 [The New Epoch Server - Blue](https://github.com/Diablolend/TheNewEpochProject/wiki/The-New-Epoch-Server-Blue) 🔵
-* Правила
+* [Правила](https://github.com/Diablolend/TheNewEpochProject/wiki/ЕДИНЫЕ-ПРАВИЛА-СЕРВЕРОВ-MINECRAFT-(ЕПСМ))
 * Гайды
 * Плагины
 
